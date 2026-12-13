@@ -306,25 +306,23 @@ name = "CNRS"
 url = "https://www.cnrs.fr/"
 logo = "/cnrs.png"
 
-#[[extra.consortium.members]]
-#name = "Simula"
-#url = "https://www.simula.no"
-#logo = "/SRL.png"
-
-[[extra.consortium.members]]
-name = "University of Tartu"
-url = "https://ut.ee/en"
-logo = "/Tartu.png"
-
 [[extra.consortium.members]]
 name = "GEORODE"
 url = "https://github.com/benbovy"
 logo = "/georode_logo.png"
 
 [[extra.consortium.members]]
+name = "Lampata"
+url = "https://lampata.co.uk/"
+logo = "/lampata_logo.svg"
+
+[[extra.consortium.members]]
 name = "LifeWatch ERIC"
 url = "https://www.lifewatch.eu"
 logo = "/LifeWatchERIClogo.png"
+
+[[extra.consortium.members]]
+name = "Pablo Richard EI"
 
 # ── Community / ecosystem (the /community page) ────────────────────────────────
 # Contributions built WITH the tools — applications, replications, datasets.

@@ -292,6 +292,7 @@ section[id], [id] { scroll-margin-top: 88px; }
 .logo-item { display: grid; place-items: center; filter: grayscale(1); opacity: .7; transition: filter .2s, opacity .2s; }
 .logo-item:hover { filter: grayscale(0); opacity: 1; }
 .logo-item img { max-height: 64px; width: auto; }
+.logo-text { font-weight: 700; font-size: 1.35rem; letter-spacing: .02em; color: var(--navy); white-space: nowrap; }
 
 /* ── Page hero (tools index, generic pages) ──────────────────────────────── */
 .page-hero {
