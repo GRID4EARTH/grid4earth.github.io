@@ -233,9 +233,12 @@ parents = cells >> 2             # O(1) hierarchical refinement</code></pre>
     <p class="section-lead">{{ e.consortium.subtitle }}</p>
     <div class="logo-row">
       {% for m in e.consortium.members %}
-      <a class="logo-item" href="{{ m.url }}" target="_blank" rel="noopener" title="{{ m.name }}">
-        <img src="{{ get_url(path=m.logo) }}" alt="{{ m.name }}">
-      </a>
+      {% if m.logo %}{% set inner = '<img src="' ~ get_url(path=m.logo) ~ '" alt="' ~ m.name ~ '">' %}{% else %}{% set inner = '<span class="logo-text">' ~ m.name ~ '</span>' %}{% endif %}
+      {% if m.url %}
+      <a class="logo-item" href="{{ m.url }}" target="_blank" rel="noopener" title="{{ m.name }}">{{ inner | safe }}</a>
+      {% else %}
+      <span class="logo-item" title="{{ m.name }}">{{ inner | safe }}</span>
+      {% endif %}
       {% endfor %}
     </div>
   </div>
